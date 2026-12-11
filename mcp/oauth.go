@@ -39,7 +39,7 @@ func Resource(r *web.Request) *web.Response {
 		"resource":                 address(r) + "/mcp",
 		"authorization_servers":    []string{address(r)},
 		"bearer_methods_supported": []string{"header"},
-		"resource_name":            "Honeydew",
+		"resource_name":            "Honeydew 2",
 	})
 }
 

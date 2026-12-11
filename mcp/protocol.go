@@ -94,7 +94,7 @@ func hello(user *models.User, wanted string) map[string]any {
 	return map[string]any{
 		"protocolVersion": version,
 		"capabilities":    map[string]any{"tools": map[string]any{}},
-		"serverInfo":      map[string]any{"name": "honeydew", "title": "Honeydew", "version": "0.2.0"},
+		"serverInfo":      map[string]any{"name": "honeydew", "title": "Honeydew 2", "version": "0.2.0"},
 		"instructions": "Honeydew keeps the record of a house: rooms, the things in them, upkeep, jobs, people and a " +
 			"timeline. You're connected as " + user.Name + ". Start with house_overview to see the rooms and what needs " +
 			"doing. Use search to answer questions like what size a filter is. When someone walks you through a room, " +

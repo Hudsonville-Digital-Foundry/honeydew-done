@@ -23,7 +23,7 @@ COPY docker/entrypoint.sh /usr/local/bin/entrypoint
 COPY .env.example ./.env
 RUN mkdir -p storage/app storage/logs && chmod +x /usr/local/bin/entrypoint
 
-ENV APP_ENV=production APP_DEBUG=false SERVER_HOST=0.0.0.0 SERVER_PORT=8000
+ENV APP_NAME="Honeydew 2" APP_ENV=production APP_DEBUG=false SERVER_HOST=0.0.0.0 SERVER_PORT=8000
 VOLUME /app/storage/app
 EXPOSE 8000
 HEALTHCHECK --interval=30s --timeout=3s --start-period=10s \

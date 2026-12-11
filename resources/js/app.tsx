@@ -11,6 +11,6 @@ void createInertiaApp({
 
         return (await page()).default;
     },
-    title: (title) => (title ? `${title} | Honeydew` : 'Honeydew'),
+    title: (title) => (title ? `${title} | Honeydew 2` : 'Honeydew 2'),
     progress: { color: 'var(--leaf)' },
 });
